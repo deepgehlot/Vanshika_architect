@@ -99,9 +99,9 @@
                                 class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-12 p-0 order-1 order-lg-1 content-col d-flex align-items-center">
                                 <div class="alternative-content-reveal left-content-reveal">
                                     <h2 class="text-uppercase">Principal <span
-                                            class="d-inline d-lg-block">Architect</span></h2>
+                                            class="d-inline d-lg-block">Designer</span></h2>
                                     <h4>"Crafting timeless elegance through eight years' expertise."</h4><br>
-                                    <p>Principal Architect Vanshika Agarwal brings over eight years of refined expertise
+                                    <p>Principal Designer Vanshika Agarwal brings over eight years of refined expertise
                                         to
                                         the luxury design landscape. Renowned for seamlessly blending sophisticated
                                         modern

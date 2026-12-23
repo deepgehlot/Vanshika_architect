@@ -9663,7 +9663,7 @@ body.light.awards-page .awards-profile-row {
 }
 
 @media (min-width: 768px) {
-  body.light.awards-page .awards-profile-row > [class*="col-"] {
+  body.light.awards-page .awards-profile-row>[class*="col-"] {
     flex: 0 0 auto !important;
     width: auto !important;
     max-width: 48% !important;
@@ -9704,6 +9704,7 @@ body.light.awards-page .awards-single-profile-img {
    MOBILE HERO VIDEO (FULL WIDTH, AUTO HEIGHT) & HAMBURGER STYLING
    ══════════════════════════════════════════════════════════════ */
 @media (max-width: 991px) {
+
   /* Full-width, auto-height hero video on mobile/tablet so nothing is cropped */
   body.home-page .hero-slider-area.alternative-hero {
     position: relative !important;
@@ -9789,7 +9790,7 @@ body.light.awards-page .awards-single-profile-img {
   }
 
   body.light.about-page .about-editorial-main-section {
-    padding-top: 8px !important;
+    padding-top: 40px !important;
     margin-top: 0 !important;
   }
 
@@ -9803,14 +9804,14 @@ body.light.awards-page .awards-single-profile-img {
     margin-bottom: 24px !important;
   }
 
-  body.light.about-page .about-profile-story-row > .col-lg-5 {
+  body.light.about-page .about-profile-story-row>.col-lg-5 {
     flex: 0 0 auto !important;
     width: auto !important;
     max-width: 45% !important;
     padding: 0 !important;
   }
 
-  body.light.about-page .about-profile-story-row > .col-lg-7 {
+  body.light.about-page .about-profile-story-row>.col-lg-7 {
     flex: 1 1 0% !important;
     width: auto !important;
     max-width: none !important;

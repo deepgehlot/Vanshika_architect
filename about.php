@@ -69,7 +69,7 @@
                                 <div class="about-story-content">
                                     <h2 class="about-editorial-title">Meet the founder.</h2>
                                     <p class="about-lead-text">
-                                        Vanshika Agarwal brings over eight years of refined expertise to luxury interior design and architecture. As the founder and Principal Architect of Vanshika Agarwal Designs, she specializes in transforming high-end bungalows, luxury apartments, and commercial spaces into stunning masterpieces.
+                                        Vanshika Agarwal brings over eight years of refined expertise to luxury interior design and architecture. As the founder and Principal Designer of Vanshika Agarwal Designs, she specializes in transforming high-end bungalows, luxury apartments, and commercial spaces into stunning masterpieces.
                                     </p>
                                     <p class="about-body-text">
                                         Her unique vision blends modern elegance with timeless charm, ensuring every space tells a compelling story. Her meticulous attention to detail and dedication to quality have established her as a sought-after name in the luxury design industry. She approaches every project as an opportunity to create functional art tailored to the client's lifestyle.
